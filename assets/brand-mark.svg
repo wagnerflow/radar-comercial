@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Radar Comercial</title>
+  <desc id="desc">Marca fictícia criada para o estudo de caso.</desc>
+  <rect width="256" height="256" rx="36" fill="#174A78"/>
+  <circle cx="128" cy="128" r="78" fill="none" stroke="#FFFFFF" stroke-width="12" opacity=".25"/>
+  <path d="M128 50v18M128 188v18M50 128h18M188 128h18" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M82 156l28-31 23 18 42-54" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="175" cy="89" r="10" fill="#F2B134"/>
+</svg>

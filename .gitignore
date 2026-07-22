@@ -1,0 +1,46 @@
+# Nunca versionar código ou artefatos executáveis neste repositório demonstrativo
+*.py
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Segredos e configurações
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+settings.json
+config.json
+
+# Dados e documentos operacionais
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.pdf
+logs/
+historico*/
+resultado*/
+
+# Pacotes, builds e arquivos temporários
+dist/
+build/
+tmp/
+temp/
+*.tmp
+*.bak
+*.zip
+*.7z
+
+# Arquivos locais
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
